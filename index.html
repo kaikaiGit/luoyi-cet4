@@ -1,0 +1,2656 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>文昌祈福 · 恭祝罗亦通过中国英语四级考试</title>
+  <meta name="description" content="三炷清香敬文昌，诚心祈愿罗亦顺利通过中国英语四级考试（CET-4），高分上岸。" />
+  <style>
+    :root {
+      --bg-deep: #100908;
+      --bg-wood: #1d100d;
+      --bg-warm: #2c1611;
+      --cinnabar: #a62622;
+      --cinnabar-bright: #cf352e;
+      --cinnabar-dark: #5e1311;
+      --gold-light: #f9e6b3;
+      --gold: #dfb668;
+      --gold-muted: #b0853d;
+      --gold-dim: rgba(223, 182, 104, 0.28);
+      --ivory: #f6ecd9;
+      --ivory-soft: rgba(246, 236, 217, 0.78);
+      --ivory-dim: rgba(246, 236, 217, 0.5);
+      --shadow-deep: rgba(0, 0, 0, 0.65);
+
+      --font-calligraphy: "Kaiti SC", "STKaiti", "KaiTi", "BiauKai", "DFKai-SB", "Songti SC", "STSong", Georgia, serif;
+      --font-serif: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+      --font-latin: "Baskerville", "Palatino Linotype", "Palatino", Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      width: 100%;
+      min-height: 100%;
+      background-color: var(--bg-deep);
+      color: var(--ivory);
+      font-family: var(--font-serif);
+      overflow-x: hidden;
+      user-select: none;
+    }
+
+    body {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      background:
+        radial-gradient(ellipse 70% 55% at 50% 42%, rgba(164, 56, 30, 0.22) 0%, rgba(44, 20, 14, 0.45) 48%, rgba(14, 8, 7, 0.98) 100%),
+        linear-gradient(180deg, #160b09 0%, #1c0f0c 52%, #110807 100%);
+    }
+
+    /* Subtle traditional temple lattice pattern backdrop */
+    .temple-backdrop {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .temple-lattice {
+      position: absolute;
+      inset: 0;
+      opacity: 0.055;
+      background-image:
+        linear-gradient(to right, rgba(223, 182, 104, 0.55) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(223, 182, 104, 0.55) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 45%, rgba(0, 0, 0, 0.9), transparent 85%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 45%, rgba(0, 0, 0, 0.9), transparent 85%);
+    }
+
+    /* Diagonal warm sanctuary light rays */
+    .light-rays {
+      position: absolute;
+      inset: -10% -10% 0 -10%;
+      background:
+        conic-gradient(
+          from 165deg at 50% -12%,
+          transparent 0deg,
+          rgba(249, 224, 160, 0.055) 12deg,
+          transparent 24deg,
+          rgba(249, 224, 160, 0.04) 34deg,
+          transparent 44deg,
+          rgba(249, 224, 160, 0.065) 54deg,
+          transparent 68deg
+        );
+      filter: blur(18px);
+      opacity: 0.9;
+      animation: rayBreath 9s ease-in-out infinite alternate;
+    }
+
+    @keyframes rayBreath {
+      0% { opacity: 0.72; transform: scale(1); }
+      100% { opacity: 1; transform: scale(1.03); }
+    }
+
+    /* Subtle sanctuary moon-gate halo behind the main tablet */
+    .sanctuary-halo {
+      position: fixed;
+      left: 50%;
+      top: 38%;
+      width: min(76vw, 560px);
+      height: min(76vw, 560px);
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: radial-gradient(
+        circle,
+        rgba(235, 178, 92, 0.14) 0%,
+        rgba(196, 86, 46, 0.07) 42%,
+        transparent 72%
+      );
+      pointer-events: none;
+      z-index: 0;
+      transition: transform 0.9s ease, opacity 0.9s ease;
+    }
+
+    body.blessing-pulse .sanctuary-halo {
+      transform: translate(-50%, -50%) scale(1.18);
+      opacity: 1;
+      background: radial-gradient(
+        circle,
+        rgba(255, 224, 138, 0.28) 0%,
+        rgba(218, 98, 48, 0.14) 45%,
+        transparent 74%
+      );
+    }
+
+    /* Floating blessing ribbons layer */
+    .wish-sky {
+      position: fixed;
+      inset: 52px 0 38% 0;
+      pointer-events: none;
+      z-index: 2;
+      overflow: hidden;
+      transition: opacity 0.4s ease;
+    }
+
+    .wish-sky.hidden {
+      opacity: 0;
+    }
+
+    .wish-ribbon {
+      position: absolute;
+      white-space: nowrap;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(118, 26, 22, 0.34), rgba(60, 20, 15, 0.44));
+      border: 1px solid rgba(223, 182, 104, 0.2);
+      color: rgba(249, 230, 179, 0.72);
+      font-size: 12.5px;
+      letter-spacing: 0.08em;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+      backdrop-filter: blur(2px);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      will-change: transform, opacity;
+      animation: driftRibbon linear forwards;
+    }
+
+    .wish-ribbon.user-wish {
+      background: linear-gradient(90deg, rgba(182, 39, 32, 0.72), rgba(124, 26, 22, 0.78));
+      border-color: rgba(249, 230, 179, 0.65);
+      color: #fff3d1;
+      font-weight: 600;
+      box-shadow: 0 0 20px rgba(235, 178, 92, 0.35);
+    }
+
+    .wish-ribbon::before {
+      content: "✦";
+      color: var(--gold);
+      font-size: 10px;
+    }
+
+    @keyframes driftRibbon {
+      0% {
+        transform: translate3d(102vw, 0, 0);
+        opacity: 0;
+      }
+      6% {
+        opacity: 0.92;
+      }
+      90% {
+        opacity: 0.88;
+      }
+      100% {
+        transform: translate3d(-110%, -18px, 0);
+        opacity: 0;
+      }
+    }
+
+    /* Full-stage Canvas for incense sticks, embers, ash, smoke, and ambient motes */
+    #shrineCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 6;
+      pointer-events: none;
+    }
+
+    /* Top utility bar */
+    .top-bar {
+      position: relative;
+      z-index: 12;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 20px;
+      max-width: 1120px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .temple-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--ivory-soft);
+      letter-spacing: 0.12em;
+    }
+
+    .meta-seal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 4px;
+      background: linear-gradient(145deg, #c42f29, #7e1915);
+      border: 1px solid rgba(249, 230, 179, 0.55);
+      color: #fbecc6;
+      font-family: var(--font-calligraphy);
+      font-size: 13px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+    }
+
+    .top-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-pill {
+      appearance: none;
+      border: 1px solid rgba(223, 182, 104, 0.28);
+      background: rgba(29, 16, 13, 0.72);
+      color: var(--ivory-soft);
+      font-family: var(--font-serif);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.22s ease;
+      backdrop-filter: blur(6px);
+    }
+
+    .icon-pill:hover {
+      border-color: rgba(249, 230, 179, 0.6);
+      color: var(--gold-light);
+      background: rgba(54, 24, 18, 0.85);
+    }
+
+    .icon-pill.active {
+      border-color: rgba(223, 182, 104, 0.58);
+      color: var(--gold-light);
+    }
+
+    .icon-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #6c5949;
+      transition: background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .icon-pill.active .icon-dot {
+      background: #f5b95b;
+      box-shadow: 0 0 8px rgba(245, 185, 91, 0.85);
+    }
+
+    /* Main Sacred Shrine Layout */
+    .shrine-main {
+      position: relative;
+      z-index: 4;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 2px 16px 18px;
+    }
+
+    /* Upper Imperial Plaque (金字匾额) */
+    .plaque-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 6px;
+      position: relative;
+    }
+
+    .plaque {
+      position: relative;
+      padding: 8px 34px 9px;
+      background: linear-gradient(180deg, #3c1411 0%, #240c0a 52%, #1a0807 100%);
+      border: 2px solid var(--gold-muted);
+      border-radius: 4px;
+      box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.65),
+        inset 0 0 0 3px #1c0a09,
+        inset 0 0 0 4px rgba(223, 182, 104, 0.45),
+        0 0 28px rgba(212, 145, 58, 0.14);
+      text-align: center;
+    }
+
+    .plaque::before,
+    .plaque::after {
+      content: "❖";
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--gold-muted);
+      font-size: 11px;
+      opacity: 0.85;
+    }
+
+    .plaque::before { left: 12px; }
+    .plaque::after { right: 12px; }
+
+    .plaque-title {
+      font-family: var(--font-calligraphy);
+      font-size: clamp(20px, 2.8vw, 27px);
+      letter-spacing: 0.34em;
+      padding-left: 0.34em;
+      font-weight: 700;
+      background: linear-gradient(180deg, #fff4d1 0%, #ecc271 58%, #b98233 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 2px 14px rgba(223, 182, 104, 0.25);
+    }
+
+    /* Middle Shrine Row: Couplets + Central Blessing Scroll */
+    .sanctuary-center {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr minmax(280px, 460px) 1fr;
+      align-items: center;
+      gap: 16px;
+      position: relative;
+      margin: 4px 0 0;
+    }
+
+    /* Vertical Couplets (对联) */
+    .couplet {
+      justify-self: center;
+      writing-mode: vertical-rl;
+      text-orientation: upright;
+      padding: 18px 11px;
+      border-radius: 3px;
+      background: linear-gradient(180deg, rgba(146, 26, 22, 0.88) 0%, rgba(105, 18, 16, 0.92) 55%, rgba(78, 13, 12, 0.9) 100%);
+      border: 1px solid rgba(223, 182, 104, 0.55);
+      box-shadow:
+        0 10px 26px rgba(0, 0, 0, 0.55),
+        inset 0 0 0 3px rgba(68, 12, 10, 0.8),
+        inset 0 0 0 4px rgba(223, 182, 104, 0.28);
+      font-family: var(--font-calligraphy);
+      font-size: clamp(16px, 1.9vw, 21px);
+      letter-spacing: 0.32em;
+      color: #fae6b4;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
+      position: relative;
+    }
+
+    .couplet::before,
+    .couplet::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 14px;
+      height: 2px;
+      background: var(--gold);
+      opacity: 0.7;
+    }
+
+    .couplet::before { top: 7px; }
+    .couplet::after { bottom: 7px; }
+
+    /* Central Blessing Tablet / Prayer Banner (罗亦祈福主笺) */
+    .blessing-tablet {
+      position: relative;
+      padding: 18px 24px 16px;
+      border-radius: 10px;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(212, 72, 48, 0.24), transparent 65%),
+        linear-gradient(180deg, rgba(66, 18, 15, 0.82) 0%, rgba(36, 13, 11, 0.88) 100%);
+      border: 1px solid rgba(223, 182, 104, 0.46);
+      box-shadow:
+        0 14px 36px rgba(0, 0, 0, 0.52),
+        inset 0 0 0 4px rgba(24, 9, 8, 0.7),
+        inset 0 0 0 5px rgba(223, 182, 104, 0.2);
+      text-align: center;
+      backdrop-filter: blur(4px);
+      transition: box-shadow 0.5s ease, border-color 0.5s ease;
+    }
+
+    body.blessing-pulse .blessing-tablet {
+      border-color: rgba(252, 224, 152, 0.88);
+      box-shadow:
+        0 14px 44px rgba(223, 168, 72, 0.28),
+        inset 0 0 24px rgba(245, 190, 95, 0.16),
+        inset 0 0 0 4px rgba(24, 9, 8, 0.65),
+        inset 0 0 0 5px rgba(249, 230, 179, 0.5);
+    }
+
+    .tablet-corner {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border-color: var(--gold);
+      border-style: solid;
+      opacity: 0.72;
+    }
+
+    .tablet-corner.tl { top: 8px; left: 8px; border-width: 1.5px 0 0 1.5px; }
+    .tablet-corner.tr { top: 8px; right: 8px; border-width: 1.5px 1.5px 0 0; }
+    .tablet-corner.bl { bottom: 8px; left: 8px; border-width: 0 0 1.5px 1.5px; }
+    .tablet-corner.br { bottom: 8px; right: 8px; border-width: 0 1.5px 1.5px 0; }
+
+    .tablet-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      letter-spacing: 0.24em;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .tablet-kicker .line {
+      width: 24px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .recipient-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .recipient-prefix {
+      font-size: 14px;
+      color: var(--ivory-soft);
+      letter-spacing: 0.18em;
+    }
+
+    .recipient-name {
+      font-family: var(--font-calligraphy);
+      font-size: clamp(32px, 4.4vw, 44px);
+      line-height: 1.1;
+      letter-spacing: 0.22em;
+      padding-left: 0.22em;
+      background: linear-gradient(180deg, #fff9e6 0%, #f7d58b 55%, #cf9540 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 2px 10px rgba(235, 178, 92, 0.3));
+    }
+
+    .red-stamp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 4px;
+      border: 1.5px solid #e04f46;
+      background: rgba(176, 34, 28, 0.85);
+      color: #fde9c7;
+      font-family: var(--font-calligraphy);
+      font-size: 12px;
+      line-height: 1.05;
+      letter-spacing: 0.04em;
+      transform: rotate(-6deg);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+      flex-shrink: 0;
+    }
+
+    .exam-title {
+      font-size: clamp(15px, 2vw, 18px);
+      color: var(--ivory);
+      letter-spacing: 0.18em;
+      margin-bottom: 4px;
+      font-weight: 500;
+    }
+
+    .exam-subtitle {
+      font-family: var(--font-latin);
+      font-size: 12px;
+      letter-spacing: 0.22em;
+      color: rgba(235, 200, 134, 0.78);
+      margin-bottom: 12px;
+    }
+
+    .merit-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .merit-badge {
+      font-size: 11.5px;
+      letter-spacing: 0.1em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(223, 182, 104, 0.1);
+      border: 1px solid rgba(223, 182, 104, 0.26);
+      color: #f3dcab;
+    }
+
+    /* Altar & Three Incense Sticks Hero Stage */
+    .altar-stage {
+      position: relative;
+      width: 100%;
+      flex: 1;
+      min-height: 295px;
+      max-height: 390px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      margin-top: 6px;
+    }
+
+    /* Interactive hit-area over incense & censer */
+    .incense-hit-area {
+      position: relative;
+      width: min(100%, 540px);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      cursor: pointer;
+    }
+
+    /* Subtle poetic status slot — reserved cleanly in flow so it never overlaps plaque or censer */
+    .stick-status-banner {
+      min-height: 24px;
+      margin-top: 6px;
+      padding: 3px 16px;
+      border-radius: 999px;
+      background: rgba(54, 20, 16, 0.72);
+      border: 1px solid rgba(223, 182, 104, 0.38);
+      color: var(--gold-light);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateY(3px);
+      transition: opacity 0.35s ease, transform 0.35s ease;
+      pointer-events: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stick-status-banner.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Live bow / blessing toast */
+    .blessing-toast {
+      position: fixed;
+      top: 56%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.92);
+      z-index: 25;
+      max-width: min(88vw, 420px);
+      padding: 12px 22px;
+      border-radius: 8px;
+      background: linear-gradient(180deg, rgba(132, 26, 22, 0.94), rgba(76, 15, 13, 0.95));
+      border: 1px solid rgba(249, 230, 179, 0.65);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.6), 0 0 24px rgba(235, 178, 92, 0.25);
+      color: #fff3d6;
+      font-size: 14.5px;
+      letter-spacing: 0.1em;
+      text-align: center;
+      line-height: 1.55;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .blessing-toast.show {
+      opacity: 1;
+      transform: translate(-50%, -58%) scale(1);
+    }
+
+    /* SVG Censer & Candles assembly */
+    .altar-svg-wrap {
+      position: relative;
+      width: min(96vw, 490px);
+      height: 158px;
+      z-index: 5;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .altar-svg {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+      filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.62));
+    }
+
+    /* Candle flame animations */
+    .candle-flame-outer {
+      transform-box: fill-box;
+      transform-origin: 50% 85%;
+      animation: flameSway 2.4s ease-in-out infinite alternate;
+    }
+
+    .candle-flame-outer.right {
+      animation-delay: -1.1s;
+      animation-duration: 2.7s;
+    }
+
+    @keyframes flameSway {
+      0% { transform: scale(0.96, 0.98) rotate(-2.2deg); opacity: 0.92; }
+      50% { transform: scale(1.03, 1.05) rotate(1.6deg); opacity: 1; }
+      100% { transform: scale(0.98, 1.02) rotate(-1.2deg); opacity: 0.95; }
+    }
+
+    /* Wooden Altar Table (红木供案) */
+    .altar-table-edge {
+      width: min(98vw, 680px);
+      height: 18px;
+      margin-top: -10px;
+      position: relative;
+      z-index: 7;
+      border-radius: 4px 4px 2px 2px;
+      background: linear-gradient(180deg, #5e2a1c 0%, #3a170f 45%, #240d09 100%);
+      border-top: 1px solid rgba(223, 182, 104, 0.42);
+      border-bottom: 2px solid #120605;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.78);
+    }
+
+    .altar-table-edge::before {
+      content: "";
+      position: absolute;
+      inset: 3px 22px auto 22px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(249, 230, 179, 0.42), transparent);
+    }
+
+    /* Three Incense Legend Pills */
+    .incense-legend {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+
+    .incense-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--ivory-soft);
+      letter-spacing: 0.08em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(29, 15, 12, 0.65);
+      border: 1px solid rgba(223, 182, 104, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    .incense-tag .ember-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #ff6b2b;
+      box-shadow: 0 0 8px #ff6b2b, 0 0 14px rgba(255, 136, 51, 0.7);
+      transition: all 0.3s ease;
+    }
+
+    .incense-tag.unlit .ember-dot {
+      background: #5a463a;
+      box-shadow: none;
+    }
+
+    .incense-tag.highlight {
+      border-color: rgba(249, 230, 179, 0.72);
+      color: var(--gold-light);
+      background: rgba(120, 32, 22, 0.55);
+    }
+
+    /* Bottom Action Controls Panel */
+    .ritual-controls {
+      position: relative;
+      z-index: 12;
+      width: 100%;
+      max-width: 780px;
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .btn-primary {
+      appearance: none;
+      cursor: pointer;
+      border: 1px solid rgba(252, 229, 169, 0.75);
+      background: linear-gradient(180deg, #cb382e 0%, #9b201b 55%, #751512 100%);
+      color: #fff6dc;
+      font-family: var(--font-serif);
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      padding: 11px 26px;
+      border-radius: 999px;
+      box-shadow:
+        0 8px 22px rgba(155, 32, 27, 0.45),
+        inset 0 1px 0 rgba(255, 240, 200, 0.42);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.18s ease, box-shadow 0.22s ease, filter 0.22s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1.5px);
+      filter: brightness(1.08);
+      box-shadow:
+        0 10px 26px rgba(196, 48, 38, 0.55),
+        0 0 18px rgba(245, 198, 108, 0.25),
+        inset 0 1px 0 rgba(255, 240, 200, 0.55);
+    }
+
+    .btn-primary:active {
+      transform: translateY(1px) scale(0.98);
+    }
+
+    .btn-secondary {
+      appearance: none;
+      cursor: pointer;
+      border: 1px solid rgba(223, 182, 104, 0.36);
+      background: linear-gradient(180deg, rgba(46, 22, 17, 0.88), rgba(28, 13, 10, 0.92));
+      color: #f3dcab;
+      font-family: var(--font-serif);
+      font-size: 13.5px;
+      letter-spacing: 0.12em;
+      padding: 10px 18px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(249, 230, 179, 0.68);
+      color: #fff4d1;
+      background: linear-gradient(180deg, rgba(72, 30, 22, 0.92), rgba(40, 18, 13, 0.95));
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary:active {
+      transform: translateY(1px);
+    }
+
+    .ritual-stats {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--ivory-dim);
+      letter-spacing: 0.1em;
+    }
+
+    .ritual-stats strong {
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    .hint-sep {
+      opacity: 0.35;
+    }
+
+    /* Modals (Fortune Slip & Add Blessing) */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 40;
+      background: rgba(9, 4, 4, 0.78);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease;
+    }
+
+    .modal-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 420px;
+      border-radius: 12px;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(196, 56, 38, 0.2), transparent 62%),
+        linear-gradient(180deg, #2d120e 0%, #1b0b09 100%);
+      border: 1.5px solid rgba(223, 182, 104, 0.55);
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.78),
+        inset 0 0 0 4px rgba(20, 8, 7, 0.78),
+        inset 0 0 0 5px rgba(223, 182, 104, 0.22);
+      padding: 24px 24px 22px;
+      position: relative;
+      transform: translateY(14px) scale(0.96);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .modal-overlay.open .modal-card {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 1px solid rgba(223, 182, 104, 0.28);
+      background: rgba(34, 15, 12, 0.75);
+      color: var(--ivory-soft);
+      font-size: 16px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+    }
+
+    .modal-close:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+
+    .modal-header {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .modal-kicker {
+      font-size: 11.5px;
+      letter-spacing: 0.24em;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .modal-title {
+      font-family: var(--font-calligraphy);
+      font-size: 24px;
+      letter-spacing: 0.18em;
+      color: var(--gold-light);
+    }
+
+    /* Fortune Slip Interior */
+    .fortune-shaking {
+      padding: 26px 0;
+      text-align: center;
+    }
+
+    .cylinder-icon {
+      font-size: 46px;
+      display: inline-block;
+      animation: shakeCylinder 0.22s ease-in-out infinite alternate;
+    }
+
+    @keyframes shakeCylinder {
+      0% { transform: rotate(-14deg) translateY(0); }
+      100% { transform: rotate(14deg) translateY(-6px); }
+    }
+
+    .fortune-slip-paper {
+      background: linear-gradient(180deg, #98201b 0%, #6f1512 100%);
+      border: 1px solid rgba(249, 230, 179, 0.65);
+      border-radius: 8px;
+      padding: 18px 18px 16px;
+      text-align: center;
+      box-shadow: inset 0 0 0 3px rgba(72, 12, 10, 0.72), inset 0 0 0 4px rgba(249, 230, 179, 0.28);
+      margin-bottom: 16px;
+    }
+
+    .fortune-rank {
+      display: inline-block;
+      padding: 3px 14px;
+      border-radius: 999px;
+      background: rgba(249, 230, 179, 0.18);
+      border: 1px solid rgba(249, 230, 179, 0.65);
+      color: #fff1c9;
+      font-size: 13px;
+      letter-spacing: 0.24em;
+      padding-left: calc(14px + 0.24em);
+      margin-bottom: 10px;
+    }
+
+    .fortune-headline {
+      font-family: var(--font-calligraphy);
+      font-size: 26px;
+      letter-spacing: 0.16em;
+      color: #ffefc2;
+      margin-bottom: 10px;
+    }
+
+    .fortune-poem {
+      font-size: 15px;
+      line-height: 1.85;
+      letter-spacing: 0.14em;
+      color: #fbead0;
+      margin-bottom: 12px;
+    }
+
+    .fortune-detail {
+      font-size: 12.5px;
+      line-height: 1.65;
+      color: rgba(255, 240, 210, 0.85);
+      padding-top: 10px;
+      border-top: 1px dashed rgba(249, 230, 179, 0.34);
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Wish Input Modal */
+    .wish-input-wrap {
+      margin-bottom: 14px;
+    }
+
+    .wish-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 8px;
+      border: 1px solid rgba(223, 182, 104, 0.4);
+      background: rgba(16, 8, 7, 0.85);
+      color: var(--ivory);
+      font-family: var(--font-serif);
+      font-size: 14.5px;
+      letter-spacing: 0.06em;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .wish-input:focus {
+      border-color: var(--gold-light);
+      box-shadow: 0 0 0 3px rgba(223, 182, 104, 0.16);
+    }
+
+    .wish-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+
+    .preset-chip {
+      appearance: none;
+      border: 1px solid rgba(223, 182, 104, 0.28);
+      background: rgba(54, 22, 16, 0.7);
+      color: #f3dcab;
+      font-family: var(--font-serif);
+      font-size: 12px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .preset-chip:hover {
+      border-color: var(--gold-light);
+      background: rgba(126, 30, 24, 0.72);
+      color: #fff4d1;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 820px) {
+      .sanctuary-center {
+        grid-template-columns: 1fr;
+        max-width: 460px;
+      }
+
+      .couplet {
+        display: none;
+      }
+
+      .top-bar {
+        padding: 10px 14px;
+      }
+
+      .plaque {
+        padding: 7px 26px 8px;
+      }
+
+      .blessing-tablet {
+        padding: 14px 16px 13px;
+      }
+
+      .altar-stage {
+        min-height: 270px;
+        max-height: 340px;
+      }
+
+      .altar-svg-wrap {
+        height: 142px;
+      }
+
+      .incense-legend {
+        gap: 8px;
+      }
+
+      .incense-tag {
+        font-size: 11px;
+        padding: 2px 8px;
+      }
+    }
+
+    @media (max-width: 440px) {
+      .temple-meta .meta-date {
+        display: none;
+      }
+
+      .action-row {
+        gap: 8px;
+      }
+
+      .btn-primary {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .btn-secondary {
+        flex: 1 1 auto;
+        justify-content: center;
+        padding: 9px 8px;
+        font-size: 12px;
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+      }
+
+      .merit-badge {
+        font-size: 11px;
+        padding: 2px 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Atmospheric Temple Background -->
+  <div class="temple-backdrop" aria-hidden="true">
+    <div class="temple-lattice"></div>
+    <div class="light-rays"></div>
+    <div class="sanctuary-halo"></div>
+  </div>
+
+  <!-- Drifting Blessing Ribbons Layer -->
+  <div class="wish-sky" id="wishSky" aria-hidden="true"></div>
+
+  <!-- Full-Stage High-DPI Canvas: Three Incense Sticks, Glowing Embers, Falling Ash & Realistic Curling Smoke -->
+  <canvas id="shrineCanvas"></canvas>
+
+  <!-- Floating Ritual Blessing Toast -->
+  <div class="blessing-toast" id="blessingToast" role="status" aria-live="polite"></div>
+
+  <!-- Top Utility Bar -->
+  <header class="top-bar">
+    <div class="temple-meta">
+      <span class="meta-seal">祈</span>
+      <span>文昌祈福殿</span>
+      <span class="meta-date" id="dateDisplay">· 四级吉日</span>
+    </div>
+    <div class="top-controls">
+      <button class="icon-pill active" id="toggleWishBtn" type="button" title="显示或隐藏祈愿飘带">
+        <span class="icon-dot"></span>
+        <span>祈愿笺</span>
+      </button>
+      <button class="icon-pill active" id="toggleSoundBtn" type="button" title="开启或关闭古寺磬音">
+        <span class="icon-dot"></span>
+        <span id="soundLabel">磬音 开</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Shrine Content -->
+  <main class="shrine-main">
+    <!-- Top Plaque -->
+    <div class="plaque-wrap">
+      <div class="plaque">
+        <div class="plaque-title">文昌护佑 · 四级必过</div>
+      </div>
+    </div>
+
+    <!-- Center Sanctuary: Couplets + Central Tablet -->
+    <section class="sanctuary-center" aria-label="罗亦四级祈福牌位">
+      <aside class="couplet" aria-label="上联">听力如流阅读顺</aside>
+
+      <div class="blessing-tablet">
+        <span class="tablet-corner tl"></span>
+        <span class="tablet-corner tr"></span>
+        <span class="tablet-corner bl"></span>
+        <span class="tablet-corner br"></span>
+
+        <div class="tablet-kicker">
+          <span class="line"></span>
+          <span>三炷清香 · 诚心祈愿</span>
+          <span class="line"></span>
+        </div>
+
+        <div class="recipient-row">
+          <span class="recipient-prefix">恭祝</span>
+          <h1 class="recipient-name">罗亦</h1>
+          <span class="red-stamp" title="四级必过印">必过<br/>上岸</span>
+        </div>
+
+        <p class="exam-title">中国英语四级考试 · 顺利通过</p>
+        <p class="exam-subtitle">CET-4 · BLESSED TO PASS · 425+ → 550+</p>
+
+        <div class="merit-badges">
+          <span class="merit-badge">听力全对</span>
+          <span class="merit-badge">阅读秒懂</span>
+          <span class="merit-badge">翻译出彩</span>
+          <span class="merit-badge">写作生花</span>
+        </div>
+      </div>
+
+      <aside class="couplet" aria-label="下联">译写生花高分来</aside>
+    </section>
+
+    <!-- Hero Altar & Incense Burner Stage -->
+    <section class="altar-stage" aria-label="三炷清香与古铜香炉">
+      <div class="incense-hit-area" id="incenseHitArea" title="轻触香案或点击下方按钮诚心一拜">
+        <div class="altar-svg-wrap" id="altarSvgWrap">
+          <svg class="altar-svg" viewBox="0 0 500 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <!-- Bronze metal gradients -->
+              <linearGradient id="bronzeBody" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#4e3420" />
+                <stop offset="22%" stop-color="#8b6239" />
+                <stop offset="46%" stop-color="#c39557" />
+                <stop offset="68%" stop-color="#7c552f" />
+                <stop offset="100%" stop-color="#3c2617" />
+              </linearGradient>
+              <linearGradient id="bronzeRim" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#5d3f25" />
+                <stop offset="30%" stop-color="#dfb56f" />
+                <stop offset="52%" stop-color="#f7dca1" />
+                <stop offset="75%" stop-color="#a2743f" />
+                <stop offset="100%" stop-color="#472d1a" />
+              </linearGradient>
+              <linearGradient id="bronzeDark" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#4b311d" />
+                <stop offset="100%" stop-color="#1e120a" />
+              </linearGradient>
+              <radialGradient id="ashBedGrad" cx="50%" cy="45%" r="55%">
+                <stop offset="0%" stop-color="#cfc8bc" />
+                <stop offset="55%" stop-color="#9e9588" />
+                <stop offset="100%" stop-color="#61584f" />
+              </radialGradient>
+              <linearGradient id="candleWax" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#7c1614" />
+                <stop offset="35%" stop-color="#cc322b" />
+                <stop offset="65%" stop-color="#b22520" />
+                <stop offset="100%" stop-color="#641110" />
+              </linearGradient>
+              <radialGradient id="candleGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="rgba(255, 224, 130, 0.72)" />
+                <stop offset="45%" stop-color="rgba(255, 136, 48, 0.28)" />
+                <stop offset="100%" stop-color="rgba(255, 100, 30, 0)" />
+              </radialGradient>
+              <linearGradient id="flameOuter" x1="50%" y1="100%" x2="50%" y2="0%">
+                <stop offset="0%" stop-color="#ff6b1a" />
+                <stop offset="55%" stop-color="#ffbe3b" />
+                <stop offset="100%" stop-color="#fff6c7" />
+              </linearGradient>
+            </defs>
+
+            <!-- Soft ground shadow under censer & candles -->
+            <ellipse cx="250" cy="158" rx="192" ry="12" fill="rgba(0,0,0,0.52)" />
+
+            <!-- LEFT PALACE CANDLE -->
+            <g transform="translate(86, 42)">
+              <circle cx="0" cy="8" r="36" fill="url(#candleGlow)" />
+              <!-- Flickering Flame -->
+              <g class="candle-flame-outer">
+                <path d="M0 -8 C6 1, 7 10, 0 15 C-7 10, -6 1, 0 -8 Z" fill="url(#flameOuter)" />
+                <path d="M0 1 C3 6, 3 11, 0 14 C-3 11, -3 6, 0 1 Z" fill="#fffdf0" />
+              </g>
+              <!-- Wick -->
+              <line x1="0" y1="14" x2="0" y2="21" stroke="#2c1912" stroke-width="1.6" />
+              <!-- Red Candle Body -->
+              <rect x="-11" y="21" width="22" height="62" rx="3" fill="url(#candleWax)" />
+              <ellipse cx="0" cy="21" rx="11" ry="3.2" fill="#e55447" />
+              <!-- Gold Decorative Band -->
+              <rect x="-11" y="37" width="22" height="4" fill="rgba(244, 206, 126, 0.55)" />
+              <text x="0" y="59" text-anchor="middle" fill="#f7dba0" font-size="11" font-family="Kaiti SC, STKaiti, serif" opacity="0.88">福</text>
+              <!-- Brass Lotus Candle Holder -->
+              <ellipse cx="0" cy="84" rx="20" ry="5" fill="url(#bronzeRim)" />
+              <path d="M-15 86 Q0 96 15 86 L7 104 L-7 104 Z" fill="url(#bronzeBody)" />
+              <ellipse cx="0" cy="107" rx="17" ry="5" fill="url(#bronzeBody)" />
+              <ellipse cx="0" cy="106" rx="14" ry="3.5" fill="url(#bronzeRim)" opacity="0.7" />
+            </g>
+
+            <!-- RIGHT PALACE CANDLE -->
+            <g transform="translate(414, 42)">
+              <circle cx="0" cy="8" r="36" fill="url(#candleGlow)" />
+              <g class="candle-flame-outer right">
+                <path d="M0 -8 C6 1, 7 10, 0 15 C-7 10, -6 1, 0 -8 Z" fill="url(#flameOuter)" />
+                <path d="M0 1 C3 6, 3 11, 0 14 C-3 11, -3 6, 0 1 Z" fill="#fffdf0" />
+              </g>
+              <line x1="0" y1="14" x2="0" y2="21" stroke="#2c1912" stroke-width="1.6" />
+              <rect x="-11" y="21" width="22" height="62" rx="3" fill="url(#candleWax)" />
+              <ellipse cx="0" cy="21" rx="11" ry="3.2" fill="#e55447" />
+              <rect x="-11" y="37" width="22" height="4" fill="rgba(244, 206, 126, 0.55)" />
+              <text x="0" y="59" text-anchor="middle" fill="#f7dba0" font-size="11" font-family="Kaiti SC, STKaiti, serif" opacity="0.88">过</text>
+              <ellipse cx="0" cy="84" rx="20" ry="5" fill="url(#bronzeRim)" />
+              <path d="M-15 86 Q0 96 15 86 L7 104 L-7 104 Z" fill="url(#bronzeBody)" />
+              <ellipse cx="0" cy="107" rx="17" ry="5" fill="url(#bronzeBody)" />
+              <ellipse cx="0" cy="106" rx="14" ry="3.5" fill="url(#bronzeRim)" opacity="0.7" />
+            </g>
+
+            <!-- ANTIQUE BRONZE TRIPOD CENSER (古铜三足香炉) -->
+            <g id="bronzeCenser">
+              <!-- Twin Upright Dragon-Ear Handles (双冲天耳) -->
+              <path d="M167 74 C144 68, 140 94, 152 106 C158 112, 169 111, 174 106" fill="none" stroke="url(#bronzeRim)" stroke-width="7.5" stroke-linecap="round" />
+              <path d="M167 74 C149 71, 147 92, 156 101" fill="none" stroke="#2a190f" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M333 74 C356 68, 360 94, 348 106 C342 112, 331 111, 326 106" fill="none" stroke="url(#bronzeRim)" stroke-width="7.5" stroke-linecap="round" />
+              <path d="M333 74 C351 71, 353 92, 344 101" fill="none" stroke="#2a190f" stroke-width="2.5" stroke-linecap="round" />
+
+              <!-- Tripod Feet (三足) -->
+              <path d="M196 135 L186 155 C185 158, 195 159, 198 155 L210 139 Z" fill="url(#bronzeDark)" stroke="rgba(223,182,104,0.35)" stroke-width="1" />
+              <path d="M304 135 L314 155 C315 158, 305 159, 302 155 L290 139 Z" fill="url(#bronzeDark)" stroke="rgba(223,182,104,0.35)" stroke-width="1" />
+              <path d="M242 138 L244 158 C245 161, 255 161, 256 158 L258 138 Z" fill="url(#bronzeBody)" stroke="rgba(223,182,104,0.4)" stroke-width="1" />
+
+              <!-- Censer Belly -->
+              <path d="M168 68 C164 114, 186 144, 250 144 C314 144, 336 114, 332 68 Z" fill="url(#bronzeBody)" stroke="rgba(249, 230, 179, 0.32)" stroke-width="1.2" />
+
+              <!-- Carved Decorative Band (回纹饰带) -->
+              <path d="M170 84 Q250 96 330 84" fill="none" stroke="#f3cf87" stroke-width="1.4" opacity="0.65" />
+              <path d="M172 95 Q250 107 328 95" fill="none" stroke="#f3cf87" stroke-width="1.2" opacity="0.52" />
+              <path d="M174 89.5 Q250 101.5 326 89.5" fill="none" stroke="#3c2414" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.7" />
+
+              <!-- Central Gilded Medallion on Censer Belly -->
+              <circle cx="250" cy="116" r="18" fill="#3a2314" stroke="url(#bronzeRim)" stroke-width="2" />
+              <circle cx="250" cy="116" r="14.5" fill="none" stroke="rgba(249, 230, 179, 0.45)" stroke-width="0.9" />
+              <text x="250" y="122" text-anchor="middle" fill="#f7dca1" font-size="16" font-weight="700" font-family="Kaiti SC, STKaiti, serif">文昌</text>
+
+              <!-- Censer Top Rim (Back) -->
+              <ellipse cx="250" cy="68" rx="85" ry="15" fill="url(#bronzeRim)" stroke="#3e2614" stroke-width="1.2" />
+              <ellipse cx="250" cy="68" rx="77" ry="11.5" fill="#2c1a10" />
+
+              <!-- Incense Ash Mound (香灰床 — anchor point for the 3 incense sticks!) -->
+              <ellipse id="ashAnchor" cx="250" cy="69" rx="71" ry="10.5" fill="url(#ashBedGrad)" />
+              <path d="M188 69 Q250 56 312 69 Q250 78 188 69 Z" fill="rgba(242, 236, 226, 0.48)" />
+
+              <!-- Front Lip Highlight to tuck sticks visually inside the rim -->
+              <path d="M167 70 Q250 86 333 70" fill="none" stroke="url(#bronzeRim)" stroke-width="4.2" stroke-linecap="round" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="altar-table-edge"></div>
+      </div>
+
+      <!-- Three Incense Legend -->
+      <div class="incense-legend" id="incenseLegend">
+        <span class="incense-tag" data-stick="0"><span class="ember-dot"></span>一柱 · 静心香</span>
+        <span class="incense-tag" data-stick="1"><span class="ember-dot"></span>二柱 · 文昌香</span>
+        <span class="incense-tag" data-stick="2"><span class="ember-dot"></span>三柱 · 金榜香</span>
+      </div>
+      <div class="stick-status-banner" id="stickStatusBanner" aria-live="polite">三炷清香已敬上 · 祈愿罗亦英语四级顺利通过</div>
+    </section>
+
+    <!-- Interactive Ritual Controls -->
+    <section class="ritual-controls" aria-label="祈福互动操作">
+      <div class="action-row">
+        <button class="btn-primary" id="prayBtn" type="button">
+          <span>🙏</span>
+          <span id="prayBtnText">诚心一拜 · 祈福罗亦</span>
+        </button>
+        <button class="btn-secondary" id="relightBtn" type="button">
+          <span>🔥</span>
+          <span>敬新香</span>
+        </button>
+        <button class="btn-secondary" id="fortuneBtn" type="button">
+          <span>🎋</span>
+          <span>求四级上上签</span>
+        </button>
+        <button class="btn-secondary" id="wishBtn" type="button">
+          <span>✍️</span>
+          <span>添一句祝福</span>
+        </button>
+      </div>
+      <div class="ritual-stats">
+        <span>已为罗亦祈福 <strong id="bowCount">0</strong> 拜</span>
+        <span class="hint-sep">|</span>
+        <span>香火状态：<strong id="incenseStateText">三炷齐燃</strong></span>
+        <span class="hint-sep">|</span>
+        <span>轻划烟雾可拂动青烟</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal 1: CET-4 Lucky Fortune Slip (求四级上上签) -->
+  <div class="modal-overlay" id="fortuneModal" role="dialog" aria-modal="true" aria-labelledby="fortuneModalTitle">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close="fortuneModal" aria-label="关闭">×</button>
+      <div class="modal-header">
+        <div class="modal-kicker">文昌灵签 · CET-4</div>
+        <h2 class="modal-title" id="fortuneModalTitle">罗亦四级好运签</h2>
+      </div>
+      <div id="fortuneBody"></div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Send a Custom Blessing for Luo Yi (添一句祝福) -->
+  <div class="modal-overlay" id="wishModal" role="dialog" aria-modal="true" aria-labelledby="wishModalTitle">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close="wishModal" aria-label="关闭">×</button>
+      <div class="modal-header">
+        <div class="modal-kicker">点亮祈愿笺 · 寄语罗亦</div>
+        <h2 class="modal-title" id="wishModalTitle">写下四级祝福</h2>
+      </div>
+      <div class="wish-input-wrap">
+        <input
+          class="wish-input"
+          id="wishInput"
+          type="text"
+          maxlength="36"
+          placeholder="写一句祝福送给罗亦（最多36字）"
+          autocomplete="off"
+        />
+      </div>
+      <div class="wish-presets" id="wishPresets">
+        <button class="preset-chip" type="button">罗亦四级稳过，高分上岸！</button>
+        <button class="preset-chip" type="button">听力字字清晰，选项全中</button>
+        <button class="preset-chip" type="button">蒙的都对，写的全会！</button>
+        <button class="preset-chip" type="button">翻译信达雅，作文满彩霞</button>
+        <button class="preset-chip" type="button">425只是起点，冲刺550+！</button>
+      </div>
+      <div class="modal-actions">
+        <button class="btn-primary" id="submitWishBtn" type="button">放飞祈愿笺</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      /* ==================== State & Persistence ==================== */
+      const STORAGE_KEY = 'luoyi_cet4_blessing_v1';
+      let savedState = { bows: 0, wishes: [] };
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (typeof parsed.bows === 'number') savedState.bows = parsed.bows;
+          if (Array.isArray(parsed.wishes)) savedState.wishes = parsed.wishes.slice(-24);
+        }
+      } catch (_) {}
+
+      const persistState = () => {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(savedState));
+        } catch (_) {}
+      };
+
+      let soundEnabled = true;
+      let wishSkyEnabled = true;
+      let sessionBows = 0;
+
+      /* ==================== Date Display ==================== */
+      const dateDisplay = document.getElementById('dateDisplay');
+      const now = new Date();
+      dateDisplay.textContent = `· ${now.getFullYear()}年${now.getMonth() + 1}月${now.getDate()}日 吉日`;
+
+      /* ==================== Synthesized Temple Audio (Web Audio API) ==================== */
+      let audioCtx = null;
+
+      function ensureAudioCtx() {
+        if (!soundEnabled) return null;
+        if (!audioCtx) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (!Ctx) return null;
+          audioCtx = new Ctx();
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => {});
+        }
+        return audioCtx;
+      }
+
+      // Authentic synthesized bronze temple singing bowl / bell chime
+      function playTempleChime(baseFreq = 396, volume = 0.2) {
+        const ctx = ensureAudioCtx();
+        if (!ctx) return;
+
+        const t0 = ctx.currentTime;
+        const partials = [
+          { ratio: 1.0, gain: 1.0, decay: 3.6 },
+          { ratio: 2.003, gain: 0.42, decay: 2.5 },
+          { ratio: 2.756, gain: 0.22, decay: 1.9 },
+          { ratio: 4.07, gain: 0.1, decay: 1.3 }
+        ];
+
+        const master = ctx.createGain();
+        master.gain.setValueAtTime(volume, t0);
+        master.connect(ctx.destination);
+
+        partials.forEach((p) => {
+          const osc = ctx.createOscillator();
+          const g = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(baseFreq * p.ratio, t0);
+          g.gain.setValueAtTime(0.0001, t0);
+          g.gain.exponentialRampToValueAtTime(p.gain * 0.45, t0 + 0.016);
+          g.gain.exponentialRampToValueAtTime(0.0001, t0 + p.decay);
+          osc.connect(g);
+          g.connect(master);
+          osc.start(t0);
+          osc.stop(t0 + p.decay + 0.05);
+        });
+      }
+
+      // Soft warm ignition sound for lighting an incense stick
+      function playIgniteSound(pitchBoost = 0) {
+        const ctx = ensureAudioCtx();
+        if (!ctx) return;
+        const t0 = ctx.currentTime;
+
+        // Soft warm whoosh burst
+        const bufferSize = Math.floor(ctx.sampleRate * 0.24);
+        const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+        const data = buffer.getChannelData(0);
+        for (let i = 0; i < bufferSize; i++) {
+          data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (bufferSize * 0.35));
+        }
+
+        const noise = ctx.createBufferSource();
+        noise.buffer = buffer;
+
+        const filter = ctx.createBiquadFilter();
+        filter.type = 'bandpass';
+        filter.frequency.setValueAtTime(950 + pitchBoost * 180, t0);
+        filter.Q.setValueAtTime(1.4, t0);
+
+        const gain = ctx.createGain();
+        gain.gain.setValueAtTime(0.001, t0);
+        gain.gain.linearRampToValueAtTime(0.14, t0 + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.001, t0 + 0.24);
+
+        noise.connect(filter);
+        filter.connect(gain);
+        gain.connect(ctx.destination);
+        noise.start(t0);
+
+        // Delicate high harmonic bell ping
+        playTempleChime(528 + pitchBoost * 66, 0.08);
+      }
+
+      // Soft bamboo rattle sound when shaking fortune cylinder
+      function playBambooRattle() {
+        const ctx = ensureAudioCtx();
+        if (!ctx) return;
+        for (let i = 0; i < 6; i++) {
+          const delay = i * 0.095 + Math.random() * 0.02;
+          const t = ctx.currentTime + delay;
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(620 + Math.random() * 260, t);
+          osc.frequency.exponentialRampToValueAtTime(240, t + 0.045);
+          gain.gain.setValueAtTime(0.001, t);
+          gain.gain.linearRampToValueAtTime(0.09, t + 0.006);
+          gain.gain.exponentialRampToValueAtTime(0.001, t + 0.05);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(t);
+          osc.stop(t + 0.06);
+        }
+      }
+
+      /* ==================== Canvas Incense & Realistic Smoke Engine ==================== */
+      const canvas = document.getElementById('shrineCanvas');
+      const ctx = canvas.getContext('2d');
+      const ashAnchorEl = document.getElementById('ashAnchor');
+      const incenseLegendEls = Array.from(document.querySelectorAll('.incense-tag'));
+      const stickStatusBanner = document.getElementById('stickStatusBanner');
+      const incenseStateText = document.getElementById('incenseStateText');
+
+      let dpr = Math.min(window.devicePixelRatio || 1, 2);
+      let vw = window.innerWidth;
+      let vh = window.innerHeight;
+
+      // Anchor position of the censer ash bed in viewport CSS coordinates
+      let anchor = { x: vw / 2, y: vh * 0.72, rx: 66, scale: 1 };
+
+      function syncAnchor(shiftParticles = false) {
+        if (!ashAnchorEl) return;
+        const rect = ashAnchorEl.getBoundingClientRect();
+        const nextX = rect.left + rect.width * 0.5;
+        const nextY = rect.top + rect.height * 0.52;
+        if (shiftParticles && (Math.abs(nextX - anchor.x) > 0.2 || Math.abs(nextY - anchor.y) > 0.2)) {
+          const dx = nextX - anchor.x;
+          const dy = nextY - anchor.y;
+          sticks.forEach((st) => {
+            st.smokeNodes.forEach((n) => {
+              n.x += dx;
+              n.y += dy;
+            });
+          });
+        }
+        anchor.x = nextX;
+        anchor.y = nextY;
+        anchor.rx = rect.width * 0.5;
+        anchor.scale = Math.max(0.68, Math.min(1.08, rect.width / 142));
+      }
+
+      function updateCanvasMetrics() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        vw = window.innerWidth;
+        vh = window.innerHeight;
+        canvas.width = Math.round(vw * dpr);
+        canvas.height = Math.round(vh * dpr);
+        canvas.style.width = vw + 'px';
+        canvas.style.height = vh + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        syncAnchor(false);
+      }
+
+      // Pointer breeze tracking so user can gently swirl the incense smoke
+      const pointer = { x: -999, y: -999, vx: 0, vy: 0, active: false };
+      function onPointerMove(clientX, clientY) {
+        if (pointer.active) {
+          pointer.vx = Math.max(-18, Math.min(18, (clientX - pointer.x) * 0.45));
+          pointer.vy = Math.max(-18, Math.min(18, (clientY - pointer.y) * 0.45));
+        }
+        pointer.x = clientX;
+        pointer.y = clientY;
+        pointer.active = true;
+      }
+
+      window.addEventListener('mousemove', (e) => onPointerMove(e.clientX, e.clientY), { passive: true });
+      window.addEventListener('touchmove', (e) => {
+        if (e.touches && e.touches[0]) {
+          onPointerMove(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: true });
+      window.addEventListener('touchend', () => { pointer.active = false; }, { passive: true });
+
+      // Three incense sticks definition (Left: 静心香, Center: 文昌香, Right: 金榜香)
+      const STICKS_META = [
+        { name: '静心香', blessing: '点燃第一柱 · 静心香（听力澄明）', offsetX: -28, tilt: -0.052, baseHeight: 152, seed: 1.1 },
+        { name: '文昌香', blessing: '点燃第二柱 · 文昌香（文思泉涌）', offsetX: 0, tilt: 0, baseHeight: 164, seed: 2.7 },
+        { name: '金榜香', blessing: '点燃第三柱 · 金榜香（四级必过）', offsetX: 28, tilt: 0.052, baseHeight: 152, seed: 4.3 }
+      ];
+
+      // Each stick burns down gracefully over ~18 minutes of real time (alive yet enduring)
+      const BURN_RATE_PER_SEC = 0.0009;
+
+      const sticks = STICKS_META.map((m, i) => ({
+        index: i,
+        ...m,
+        lit: true,
+        burnProgress: 0.04 + i * 0.005, // Already freshly lit and burning gently on load
+        emberFlare: 0,
+        ashLength: 5 + i * 1.4,
+        smokeNodes: [],
+        smokeAccumulator: 0
+      }));
+
+      // Ambient particles: golden temple dust motes, celebration sparks, falling ash flakes, bow ripples
+      const dustMotes = [];
+      const sparks = [];
+      const fallingAsh = [];
+      const ripples = [];
+
+      function initDustMotes() {
+        dustMotes.length = 0;
+        const count = vw < 600 ? 22 : 38;
+        for (let i = 0; i < count; i++) {
+          dustMotes.push({
+            x: Math.random() * vw,
+            y: Math.random() * vh,
+            r: 0.8 + Math.random() * 1.9,
+            vy: -0.08 - Math.random() * 0.22,
+            vx: (Math.random() - 0.5) * 0.16,
+            phase: Math.random() * Math.PI * 2,
+            alpha: 0.15 + Math.random() * 0.45
+          });
+        }
+      }
+
+      // Compute exact base & tip coordinates of each stick
+      function getStickGeometry(stick) {
+        const s = anchor.scale;
+        const baseX = anchor.x + stick.offsetX * s;
+        const baseY = anchor.y + (stick.index === 1 ? -2 : 1) * s;
+        const maxLen = stick.baseHeight * s;
+        const bambooFoot = 24 * s;
+        const burnableLen = maxLen - bambooFoot;
+        const remainingLen = bambooFoot + burnableLen * Math.max(0.03, 1 - stick.burnProgress);
+
+        const dx = Math.sin(stick.tilt);
+        const dy = -Math.cos(stick.tilt);
+
+        return {
+          baseX,
+          baseY,
+          bambooX: baseX + dx * bambooFoot,
+          bambooY: baseY + dy * bambooFoot,
+          tipX: baseX + dx * remainingLen,
+          tipY: baseY + dy * remainingLen,
+          dx,
+          dy,
+          remainingLen,
+          scale: s
+        };
+      }
+
+      // Pre-populate gentle sinuous smoke ribbons immediately on page load so the 3 sticks look poetic at frame 1
+      function prewarmSmoke() {
+        sticks.forEach((stick) => {
+          stick.smokeNodes.length = 0;
+          if (!stick.lit) return;
+          const g = getStickGeometry(stick);
+          const steps = 84;
+          const spreadDir = stick.index === 0 ? -1 : stick.index === 2 ? 1 : 0.15;
+          for (let k = steps; k >= 1; k--) {
+            const age = k * 0.055;
+            const p = age / 5.6;
+            const rise = age * 46;
+            const sway =
+              Math.sin(age * 2.15 + stick.seed) * (Math.pow(p, 1.1) * 34) +
+              Math.sin(age * 4.2 - stick.seed * 1.4) * (Math.pow(p, 1.3) * 14) +
+              spreadDir * Math.pow(p, 1.5) * 26;
+            stick.smokeNodes.push({
+              x: g.tipX + sway,
+              y: g.tipY - rise,
+              vx: 0,
+              vy: -0.78 - Math.random() * 0.12,
+              age,
+              maxAge: 5.8 + Math.random() * 1.0,
+              seed: stick.seed
+            });
+          }
+        });
+      }
+
+      // Animated lighter flame state during "敬新香" ritual
+      const lighterAnim = {
+        active: false,
+        step: 0,
+        stepTime: 0,
+        x: 0,
+        y: 0,
+        fromX: 0,
+        fromY: 0
+      };
+
+      function syncStickLegendUI() {
+        let litCount = 0;
+        sticks.forEach((st, idx) => {
+          const el = incenseLegendEls[idx];
+          if (!el) return;
+          el.classList.toggle('unlit', !st.lit);
+          if (st.lit) litCount++;
+        });
+        if (litCount === 3) {
+          incenseStateText.textContent = '三炷齐燃';
+        } else if (litCount > 0) {
+          incenseStateText.textContent = `已燃 ${litCount} 炷`;
+        } else {
+          incenseStateText.textContent = '待敬新香';
+        }
+      }
+
+      function showStatusBanner(text, duration = 2600) {
+        stickStatusBanner.textContent = text;
+        stickStatusBanner.classList.add('visible');
+        clearTimeout(showStatusBanner._timer);
+        if (duration > 0) {
+          showStatusBanner._timer = setTimeout(() => {
+            stickStatusBanner.classList.remove('visible');
+          }, duration);
+        }
+      }
+
+      function spawnEmberSparks(x, y, count = 14, golden = false) {
+        for (let i = 0; i < count; i++) {
+          const angle = -Math.PI * 0.5 + (Math.random() - 0.5) * Math.PI * 1.35;
+          const speed = 0.7 + Math.random() * 2.4;
+          sparks.push({
+            x: x + (Math.random() - 0.5) * 6,
+            y: y + (Math.random() - 0.5) * 4,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - (golden ? 0.8 : 0.3),
+            size: golden ? 1.4 + Math.random() * 2.4 : 1 + Math.random() * 1.8,
+            life: 0,
+            maxLife: golden ? 1.1 + Math.random() * 1.0 : 0.45 + Math.random() * 0.45,
+            golden
+          });
+        }
+      }
+
+      function startRelightRitual() {
+        if (lighterAnim.active) return;
+
+        // Reset all three sticks to fresh unlit full length
+        sticks.forEach((st) => {
+          st.lit = false;
+          st.burnProgress = 0;
+          st.ashLength = 0;
+          st.emberFlare = 0;
+          st.smokeNodes.length = 0;
+        });
+        incenseLegendEls.forEach((el) => el.classList.remove('highlight'));
+        syncStickLegendUI();
+
+        const firstGeom = getStickGeometry(sticks[0]);
+        lighterAnim.active = true;
+        lighterAnim.step = 0;
+        lighterAnim.stepTime = 0;
+        lighterAnim.fromX = firstGeom.tipX - 65;
+        lighterAnim.fromY = firstGeom.tipY + 30;
+        lighterAnim.x = lighterAnim.fromX;
+        lighterAnim.y = lighterAnim.fromY;
+
+        showStatusBanner('正在为罗亦敬上三炷新香…', 4200);
+      }
+
+      function updateLighterRitual(dt) {
+        if (!lighterAnim.active) return;
+        lighterAnim.stepTime += dt;
+
+        const targetStick = sticks[lighterAnim.step];
+        if (!targetStick) {
+          // Exiting gracefully after lighting all 3 sticks
+          lighterAnim.x += 95 * dt;
+          lighterAnim.y += 35 * dt;
+          if (lighterAnim.stepTime > 0.48) {
+            lighterAnim.active = false;
+            incenseLegendEls.forEach((el) => el.classList.remove('highlight'));
+            showStatusBanner('三炷清香敬毕 · 祈愿罗亦四级高分必过', 3200);
+          }
+          return;
+        }
+
+        const g = getStickGeometry(targetStick);
+        const travelDur = 0.42;
+        const holdDur = 0.45;
+        const t = Math.min(1, lighterAnim.stepTime / travelDur);
+        const ease = 1 - Math.pow(1 - t, 3);
+
+        lighterAnim.x = lighterAnim.fromX + (g.tipX - lighterAnim.fromX) * ease;
+        lighterAnim.y = lighterAnim.fromY + (g.tipY - lighterAnim.fromY) * ease;
+
+        if (lighterAnim.stepTime >= travelDur && !targetStick.lit) {
+          targetStick.lit = true;
+          targetStick.emberFlare = 1.4;
+          targetStick.ashLength = 2;
+          playIgniteSound(targetStick.index);
+          spawnEmberSparks(g.tipX, g.tipY, 16, false);
+          incenseLegendEls.forEach((el, idx) => el.classList.toggle('highlight', idx === targetStick.index));
+          showStatusBanner(targetStick.blessing, 1600);
+          syncStickLegendUI();
+        }
+
+        if (lighterAnim.stepTime >= travelDur + holdDur) {
+          lighterAnim.fromX = g.tipX;
+          lighterAnim.fromY = g.tipY;
+          lighterAnim.step++;
+          lighterAnim.stepTime = 0;
+        }
+      }
+
+      function drawLighterFlame(time) {
+        if (!lighterAnim.active) return;
+        const x = lighterAnim.x;
+        const y = lighterAnim.y;
+        const flicker = Math.sin(time * 24) * 1.4;
+
+        ctx.save();
+        // Warm glow halo
+        const glow = ctx.createRadialGradient(x, y - 6, 2, x, y - 6, 36);
+        glow.addColorStop(0, 'rgba(255, 224, 130, 0.72)');
+        glow.addColorStop(0.45, 'rgba(255, 118, 36, 0.28)');
+        glow.addColorStop(1, 'rgba(255, 80, 20, 0)');
+        ctx.fillStyle = glow;
+        ctx.beginPath();
+        ctx.arc(x, y - 6, 36, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Flame teardrop
+        const flameGrad = ctx.createLinearGradient(x, y + 6, x, y - 22);
+        flameGrad.addColorStop(0, '#ff621a');
+        flameGrad.addColorStop(0.55, '#ffc442');
+        flameGrad.addColorStop(1, '#fff9d6');
+        ctx.fillStyle = flameGrad;
+        ctx.beginPath();
+        ctx.moveTo(x, y - 22 + flicker * 0.4);
+        ctx.bezierCurveTo(x + 9, y - 8, x + 8, y + 4, x, y + 7);
+        ctx.bezierCurveTo(x - 8, y + 4, x - 9, y - 8, x, y - 22 + flicker * 0.4);
+        ctx.fill();
+
+        // Bright inner flame core
+        ctx.fillStyle = '#fffdf0';
+        ctx.beginPath();
+        ctx.moveTo(x, y - 11);
+        ctx.bezierCurveTo(x + 4, y - 3, x + 3.5, y + 3, x, y + 5);
+        ctx.bezierCurveTo(x - 3.5, y + 3, x - 4, y - 3, x, y - 11);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function drawIncenseStick(stick, time) {
+        const g = getStickGeometry(stick);
+        const s = g.scale;
+
+        ctx.save();
+
+        // 1. Bamboo foot (香脚) emerging from censer ash
+        ctx.lineCap = 'round';
+        ctx.strokeStyle = '#9a6f42';
+        ctx.lineWidth = Math.max(2.1, 2.7 * s);
+        ctx.beginPath();
+        ctx.moveTo(g.baseX, g.baseY);
+        ctx.lineTo(g.bambooX, g.bambooY);
+        ctx.stroke();
+
+        // 2. Sandalwood incense body (檀香体)
+        const bodyGrad = ctx.createLinearGradient(g.bambooX - 3, g.bambooY, g.tipX + 3, g.tipY);
+        bodyGrad.addColorStop(0, '#7c4c29');
+        bodyGrad.addColorStop(0.45, '#ad7543');
+        bodyGrad.addColorStop(0.85, '#8c5932');
+        bodyGrad.addColorStop(1, '#4c2c18');
+
+        ctx.strokeStyle = bodyGrad;
+        ctx.lineWidth = Math.max(3.6, 4.7 * s);
+        ctx.beginPath();
+        ctx.moveTo(g.bambooX, g.bambooY);
+        ctx.lineTo(g.tipX, g.tipY);
+        ctx.stroke();
+
+        // Subtle warm vertical rim light along stick
+        ctx.strokeStyle = 'rgba(249, 224, 174, 0.24)';
+        ctx.lineWidth = 1.1;
+        ctx.beginPath();
+        ctx.moveTo(g.bambooX - 1, g.bambooY);
+        ctx.lineTo(g.tipX - 1, g.tipY);
+        ctx.stroke();
+
+        // 3. Burned ash tip & live glowing ember (星火炭头 + 香灰)
+        if (stick.lit) {
+          const pulse = 0.86 + 0.14 * Math.sin(time * 5.2 + stick.seed * 3) + stick.emberFlare * 0.45;
+
+          // Subtle charred collar right under ember
+          ctx.strokeStyle = '#23130d';
+          ctx.lineWidth = Math.max(3.8, 4.9 * s);
+          ctx.beginPath();
+          ctx.moveTo(g.tipX - g.dx * 4, g.tipY - g.dy * 4);
+          ctx.lineTo(g.tipX, g.tipY);
+          ctx.stroke();
+
+          // Delicate pale-grey ash cylinder curling slightly above the glowing ember
+          if (stick.ashLength > 0.8) {
+            const ashLen = stick.ashLength * s;
+            const bend = Math.sin(stick.seed * 2.1) * (ashLen * 0.16);
+            ctx.strokeStyle = 'rgba(202, 195, 184, 0.82)';
+            ctx.lineWidth = Math.max(2.9, 3.6 * s);
+            ctx.beginPath();
+            ctx.moveTo(g.tipX, g.tipY);
+            ctx.quadraticCurveTo(
+              g.tipX + g.dx * (ashLen * 0.5) + bend * 0.4,
+              g.tipY + g.dy * (ashLen * 0.5),
+              g.tipX + g.dx * ashLen + bend,
+              g.tipY + g.dy * ashLen
+            );
+            ctx.stroke();
+          }
+
+          // Outer warm ember aura
+          const glowRadius = (18 + stick.emberFlare * 14) * s;
+          const aura = ctx.createRadialGradient(g.tipX, g.tipY, 0.8, g.tipX, g.tipY, glowRadius);
+          aura.addColorStop(0, `rgba(255, 226, 150, ${Math.min(0.95, 0.65 * pulse)})`);
+          aura.addColorStop(0.28, `rgba(255, 102, 34, ${Math.min(0.85, 0.48 * pulse)})`);
+          aura.addColorStop(0.65, `rgba(205, 42, 18, ${0.15 * pulse})`);
+          aura.addColorStop(1, 'rgba(205, 42, 18, 0)');
+          ctx.fillStyle = aura;
+          ctx.beginPath();
+          ctx.arc(g.tipX, g.tipY, glowRadius, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Core incandescent charcoal ring
+          const coreGrad = ctx.createRadialGradient(g.tipX, g.tipY, 0.5, g.tipX, g.tipY, 4.6 * s);
+          coreGrad.addColorStop(0, '#fff7d6');
+          coreGrad.addColorStop(0.45, '#ff8933');
+          coreGrad.addColorStop(0.85, '#c42712');
+          coreGrad.addColorStop(1, 'rgba(90, 20, 12, 0)');
+          ctx.fillStyle = coreGrad;
+          ctx.beginPath();
+          ctx.arc(g.tipX, g.tipY, 4.6 * s, 0, Math.PI * 2);
+          ctx.fill();
+        } else {
+          // Unlit blunt incense tip
+          ctx.fillStyle = '#6c4223';
+          ctx.beginPath();
+          ctx.arc(g.tipX, g.tipY, Math.max(2.0, 2.5 * s), 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        ctx.restore();
+      }
+
+      // Draw silk-like volumetric curling smoke ribbons for each stick
+      function drawSmokeRibbon(stick, time) {
+        const nodes = stick.smokeNodes;
+        if (nodes.length < 4) return;
+
+        ctx.save();
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+
+        // Layer 1: Soft misty puffs in the upper turbulent zone (eliminates sharp band seams)
+        for (let i = 4; i < nodes.length - 1; i += 3) {
+          const curr = nodes[i];
+          const progress = curr.age / curr.maxAge;
+          if (progress < 0.14 || progress >= 0.98) continue;
+
+          const fadeIn = Math.min(1, (progress - 0.14) / 0.22);
+          const fadeOut = Math.pow(1 - progress, 1.55);
+          const alpha = fadeIn * fadeOut * 0.068;
+          const radius = 10 + progress * 38;
+          const puffX = curr.x + Math.sin(curr.age * 2.3 + stick.seed) * progress * 8;
+
+          const grad = ctx.createRadialGradient(puffX, curr.y, 0, puffX, curr.y, radius);
+          grad.addColorStop(0, `rgba(228, 224, 222, ${alpha.toFixed(4)})`);
+          grad.addColorStop(0.55, `rgba(210, 214, 224, ${(alpha * 0.45).toFixed(4)})`);
+          grad.addColorStop(1, 'rgba(210, 214, 224, 0)');
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.arc(puffX, curr.y, radius, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // Layer 2: Smooth quadratic-spline secondary braided silk curl
+        for (let strand = 0; strand < 2; strand++) {
+          const phaseShift = strand === 0 ? 0 : 1.9;
+          const ampScale = strand === 0 ? 1.0 : -0.75;
+
+          for (let i = 1; i < nodes.length - 2; i++) {
+            const p0 = nodes[i - 1];
+            const p1 = nodes[i];
+            const p2 = nodes[i + 1];
+            const progress = p1.age / p1.maxAge;
+            if (progress >= 0.96) continue;
+
+            const fadeIn = Math.min(1, progress / 0.05);
+            const fadeOut = Math.pow(1 - progress, 2.05);
+            // Gently soften opacity higher up so blessing tablet text stays crystal-clear
+            const alpha = fadeIn * fadeOut * (strand === 0 ? 0.22 : 0.14);
+            const width = (strand === 0 ? 1.4 : 1.0) + Math.pow(progress, 0.95) * (strand === 0 ? 13 : 9);
+
+            const off0 = Math.sin(p0.age * 3.8 + time * 1.15 + stick.seed + phaseShift) * Math.pow(p0.age / p0.maxAge, 1.15) * 11 * ampScale;
+            const off1 = Math.sin(p1.age * 3.8 + time * 1.15 + stick.seed + phaseShift) * Math.pow(progress, 1.15) * 11 * ampScale;
+            const off2 = Math.sin(p2.age * 3.8 + time * 1.15 + stick.seed + phaseShift) * Math.pow(p2.age / p2.maxAge, 1.15) * 11 * ampScale;
+
+            const mx1 = (p0.x + off0 + p1.x + off1) * 0.5;
+            const my1 = (p0.y + p1.y) * 0.5;
+            const mx2 = (p1.x + off1 + p2.x + off2) * 0.5;
+            const my2 = (p1.y + p2.y) * 0.5;
+
+            const r = Math.round(246 - progress * 22);
+            const g = Math.round(236 - progress * 12);
+            const b = Math.round(224 + progress * 14);
+
+            ctx.strokeStyle = `rgba(${r}, ${g}, ${b}, ${alpha.toFixed(4)})`;
+            ctx.lineWidth = width;
+            ctx.beginPath();
+            ctx.moveTo(mx1, my1);
+            ctx.quadraticCurveTo(p1.x + off1, p1.y, mx2, my2);
+            ctx.stroke();
+          }
+        }
+
+        // Layer 3: Crisp luminous laminar filament right above the glowing ember tip
+        for (let i = 1; i < nodes.length - 2; i++) {
+          const p0 = nodes[i - 1];
+          const p1 = nodes[i];
+          const p2 = nodes[i + 1];
+          const progress = p1.age / p1.maxAge;
+          if (progress > 0.42) continue;
+
+          const local = progress / 0.42;
+          const fadeIn = Math.min(1, progress / 0.025);
+          const fadeOut = Math.pow(1 - local, 1.85);
+          const alpha = fadeIn * fadeOut * 0.34;
+
+          const mx1 = (p0.x + p1.x) * 0.5;
+          const my1 = (p0.y + p1.y) * 0.5;
+          const mx2 = (p1.x + p2.x) * 0.5;
+          const my2 = (p1.y + p2.y) * 0.5;
+
+          ctx.strokeStyle = `rgba(255, 248, 236, ${alpha.toFixed(4)})`;
+          ctx.lineWidth = 1.0 + local * 2.0;
+          ctx.beginPath();
+          ctx.moveTo(mx1, my1);
+          ctx.quadraticCurveTo(p1.x, p1.y, mx2, my2);
+          ctx.stroke();
+        }
+
+        ctx.restore();
+      }
+
+      function updateSimulation(dt, time) {
+        updateLighterRitual(dt);
+
+        // Damp pointer breeze velocity
+        pointer.vx *= 0.88;
+        pointer.vy *= 0.88;
+
+        let anyFinished = false;
+
+        sticks.forEach((stick) => {
+          const g = getStickGeometry(stick);
+          stick.emberFlare = Math.max(0, stick.emberFlare - dt * 1.35);
+
+          if (stick.lit) {
+            // Very slow organic burning
+            stick.burnProgress += BURN_RATE_PER_SEC * dt;
+            stick.ashLength += 0.24 * dt;
+
+            // Periodically flake off a tiny bit of curled ash into the censer
+            if (stick.ashLength > 13.5) {
+              stick.ashLength = 2.5;
+              fallingAsh.push({
+                x: g.tipX + (Math.random() - 0.5) * 4,
+                y: g.tipY - 5,
+                vx: (Math.random() - 0.5) * 0.4,
+                vy: 0.4 + Math.random() * 0.5,
+                targetY: anchor.y + (Math.random() - 0.5) * 6,
+                alpha: 0.85,
+                size: 2.2
+              });
+            }
+
+            if (stick.burnProgress >= 0.96) {
+              stick.lit = false;
+              anyFinished = true;
+            }
+
+            // Spawn fresh smoke nodes smoothly from exact burning tip
+            stick.smokeAccumulator += dt;
+            const emitInterval = 0.045;
+            while (stick.smokeAccumulator >= emitInterval) {
+              stick.smokeAccumulator -= emitInterval;
+              stick.smokeNodes.unshift({
+                x: g.tipX,
+                y: g.tipY - 2,
+                vx: (Math.random() - 0.5) * 0.08,
+                vy: -0.78 - Math.random() * 0.12,
+                age: 0,
+                maxAge: 5.8 + Math.random() * 1.1,
+                seed: stick.seed
+              });
+            }
+          }
+
+          // Advect smoke nodes with curl-like laminar -> turbulent flow + interactive pointer breeze
+          for (let i = stick.smokeNodes.length - 1; i >= 0; i--) {
+            const n = stick.smokeNodes[i];
+            n.age += dt;
+            if (n.age >= n.maxAge) {
+              stick.smokeNodes.splice(i, 1);
+              continue;
+            }
+
+            const progress = n.age / n.maxAge;
+            // Smooth transition from laminar straight rise to graceful S-curve curl & subtle outward fan
+            const turb = Math.pow(progress, 1.18);
+            const spreadBias = stick.index === 0 ? -0.14 : stick.index === 2 ? 0.14 : 0.02;
+            const curlForce =
+              Math.sin(n.y * 0.02 + time * 1.25 + n.seed) * 0.78 +
+              Math.cos(n.y * 0.041 - time * 1.7 + n.seed * 1.9) * 0.42 +
+              spreadBias;
+
+            // Gentle temple air draft slightly swaying across all three plumes in harmony
+            const hallDraft = Math.sin(time * 0.48 + n.y * 0.005) * 0.24;
+
+            n.vx += (curlForce * turb + hallDraft * turb) * dt * 2.6;
+            n.vx *= 0.962;
+
+            // Interactive hand/mouse breeze when sweeping over the smoke
+            if (pointer.active && (Math.abs(pointer.vx) > 0.2 || Math.abs(pointer.vy) > 0.2)) {
+              const dx = n.x - pointer.x;
+              const dy = n.y - pointer.y;
+              const distSq = dx * dx + dy * dy;
+              const radius = 120;
+              if (distSq < radius * radius) {
+                const influence = (1 - Math.sqrt(distSq) / radius) * 0.22;
+                n.vx += pointer.vx * influence;
+                n.vy += pointer.vy * influence * 0.25;
+              }
+            }
+
+            // Buoyancy keeps smoke gently ascending
+            n.vy += (-0.82 - n.vy) * dt * 1.8;
+
+            n.x += n.vx * dt * 60;
+            n.y += n.vy * dt * 60;
+          }
+        });
+
+        if (anyFinished) {
+          syncStickLegendUI();
+          showStatusBanner('清香已燃尽，点击「敬新香」可续燃祈福', 4000);
+        }
+
+        // Update floating golden temple dust motes
+        dustMotes.forEach((m) => {
+          m.y += m.vy * dt * 60;
+          m.x += (m.vx + Math.sin(time * 0.7 + m.phase) * 0.12) * dt * 60;
+          if (m.y < -10) {
+            m.y = vh + 10;
+            m.x = Math.random() * vw;
+          }
+          if (m.x < -10) m.x = vw + 10;
+          if (m.x > vw + 10) m.x = -10;
+        });
+
+        // Update ember sparks & celebration gold flakes
+        for (let i = sparks.length - 1; i >= 0; i--) {
+          const sp = sparks[i];
+          sp.life += dt;
+          if (sp.life >= sp.maxLife) {
+            sparks.splice(i, 1);
+            continue;
+          }
+          sp.x += sp.vx * dt * 60;
+          sp.y += sp.vy * dt * 60;
+          sp.vy += (sp.golden ? -0.015 : 0.04) * dt * 60;
+          sp.vx *= 0.985;
+        }
+
+        // Update falling ash flakes
+        for (let i = fallingAsh.length - 1; i >= 0; i--) {
+          const a = fallingAsh[i];
+          a.x += (a.vx + Math.sin(time * 5 + i) * 0.12) * dt * 60;
+          a.y += a.vy * dt * 60;
+          if (a.y >= a.targetY) {
+            a.alpha -= dt * 2.4;
+          }
+          if (a.alpha <= 0) fallingAsh.splice(i, 1);
+        }
+
+        // Update sacred bow ripples
+        for (let i = ripples.length - 1; i >= 0; i--) {
+          const rp = ripples[i];
+          rp.life += dt;
+          if (rp.life >= rp.maxLife) {
+            ripples.splice(i, 1);
+          }
+        }
+      }
+
+      function renderCanvas(time) {
+        ctx.clearRect(0, 0, vw, vh);
+
+        // 1. Ambient golden dust motes
+        dustMotes.forEach((m) => {
+          const twinkle = 0.55 + 0.45 * Math.sin(time * 1.9 + m.phase);
+          ctx.fillStyle = `rgba(249, 224, 158, ${(m.alpha * twinkle).toFixed(3)})`;
+          ctx.beginPath();
+          ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        // 2. Expanding golden bow ripples from the censer
+        ripples.forEach((rp) => {
+          const p = rp.life / rp.maxLife;
+          const radius = 24 + p * rp.maxRadius;
+          const alpha = (1 - p) * 0.42;
+          ctx.save();
+          ctx.strokeStyle = `rgba(249, 220, 146, ${alpha.toFixed(3)})`;
+          ctx.lineWidth = 2 * (1 - p) + 0.6;
+          ctx.beginPath();
+          ctx.arc(rp.x, rp.y, radius, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.restore();
+        });
+
+        // 3. Draw smoke ribbons behind the glowing tips
+        sticks.forEach((stick) => drawSmokeRibbon(stick, time));
+
+        // 4. Draw the three incense sticks & live embers
+        sticks.forEach((stick) => drawIncenseStick(stick, time));
+
+        // 5. Draw falling ash specks
+        fallingAsh.forEach((a) => {
+          ctx.fillStyle = `rgba(212, 205, 194, ${Math.max(0, a.alpha).toFixed(3)})`;
+          ctx.beginPath();
+          ctx.arc(a.x, a.y, a.size, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        // 6. Draw golden blessing sparks & ignition embers
+        sparks.forEach((sp) => {
+          const p = sp.life / sp.maxLife;
+          const alpha = 1 - p;
+          ctx.fillStyle = sp.golden
+            ? `rgba(255, 228, 142, ${alpha.toFixed(3)})`
+            : `rgba(255, 148, 66, ${alpha.toFixed(3)})`;
+          ctx.beginPath();
+          ctx.arc(sp.x, sp.y, sp.size * (1 - p * 0.45), 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        // 7. Lighter flame when re-lighting
+        drawLighterFlame(time);
+      }
+
+      let lastTs = performance.now();
+      function animate(ts) {
+        const dt = Math.min(0.05, (ts - lastTs) / 1000);
+        lastTs = ts;
+        const time = ts / 1000;
+
+        syncAnchor(true);
+        updateSimulation(dt, time);
+        renderCanvas(time);
+        requestAnimationFrame(animate);
+      }
+
+      /* ==================== Floating Blessing Ribbons (祈愿飘带) ==================== */
+      const wishSky = document.getElementById('wishSky');
+      const DEFAULT_WISHES = [
+        '恭祝罗亦英语四级一次通过',
+        '听力清晰如母语，选项一选全对',
+        '三炷清香敬文昌，罗亦高分上岸',
+        '阅读一眼定位，长难句全秒懂',
+        '翻译信达雅，写作下笔如有神',
+        '沉着冷静发挥，稳过425冲550+',
+        '考神附体，会的都对蒙的全中',
+        '星光不负赶路人，罗亦四级必胜',
+        '词汇全认识，涂卡零失误',
+        '文昌帝君护佑罗亦金榜题名'
+      ];
+
+      let wishCursor = 0;
+
+      function launchWishRibbon(text, isUser = false) {
+        if (!wishSky) return;
+        const el = document.createElement('div');
+        el.className = 'wish-ribbon' + (isUser ? ' user-wish' : '');
+        el.textContent = text;
+
+        // Place ribbon neatly in upper sky lanes so it feels serene and layered
+        const lanes = [8, 22, 36, 52, 68];
+        const laneTop = lanes[Math.floor(Math.random() * lanes.length)] + (Math.random() * 6 - 3);
+        const duration = isUser ? 14 + Math.random() * 3 : 17 + Math.random() * 7;
+
+        el.style.top = `${Math.max(4, Math.min(82, laneTop))}%`;
+        el.style.animationDuration = `${duration}s`;
+        wishSky.appendChild(el);
+
+        el.addEventListener('animationend', () => el.remove());
+      }
+
+      function scheduleAmbientWishes() {
+        const pool = [...savedState.wishes.slice(-6), ...DEFAULT_WISHES];
+        // Launch two gentle wishes shortly after load
+        setTimeout(() => launchWishRibbon(pool[0], false), 1200);
+        setTimeout(() => launchWishRibbon(pool[1 % pool.length], false), 5200);
+
+        setInterval(() => {
+          if (!wishSkyEnabled || document.hidden) return;
+          const allWishes = [...savedState.wishes.slice(-8), ...DEFAULT_WISHES];
+          const text = allWishes[wishCursor % allWishes.length];
+          wishCursor++;
+          launchWishRibbon(text, false);
+        }, 5600);
+      }
+
+      /* ==================== Bow / Pray Interaction (诚心三拜) ==================== */
+      const prayBtn = document.getElementById('prayBtn');
+      const prayBtnText = document.getElementById('prayBtnText');
+      const bowCountEl = document.getElementById('bowCount');
+      const blessingToast = document.getElementById('blessingToast');
+      const incenseHitArea = document.getElementById('incenseHitArea');
+
+      const BOW_MESSAGES = [
+        '一拜祈福：愿罗亦入场心静如水，听力字字入耳、全选皆中。',
+        '二拜祈福：愿罗亦阅读一目十行，翻译与写作皆文思泉涌、信达雅俱佳。',
+        '三拜礼成！三炷清香敬文昌，恭祝罗亦中国英语四级考试高分必过！',
+        '香火缭绕，文运亨通：愿罗亦每一道题都胸有成竹，稳稳上岸！',
+        '诚心再拜：愿所有的积累都在考场绽放，罗亦 CET-4 必过！',
+        '吉光护佑：愿罗亦考场逢题皆熟，查分日喜笑颜开，高分飘过！'
+      ];
+
+      function updateBowUI() {
+        bowCountEl.textContent = String(savedState.bows);
+        const step = sessionBows % 3;
+        if (sessionBows === 0) {
+          prayBtnText.textContent = '诚心一拜 · 祈福罗亦';
+        } else if (step === 1) {
+          prayBtnText.textContent = '再拜祈愿（二拜）';
+        } else if (step === 2) {
+          prayBtnText.textContent = '三拜礼成 · 祈四级必过';
+        } else {
+          prayBtnText.textContent = '继续为罗亦祈福';
+        }
+      }
+
+      function showToast(msg, ms = 3000) {
+        blessingToast.textContent = msg;
+        blessingToast.classList.add('show');
+        clearTimeout(showToast._timer);
+        showToast._timer = setTimeout(() => {
+          blessingToast.classList.remove('show');
+        }, ms);
+      }
+
+      function performBowPrayer() {
+        // Ensure sticks are burning; if all extinguished, gently auto-relight them
+        const anyLit = sticks.some((s) => s.lit);
+        if (!anyLit) {
+          startRelightRitual();
+          return;
+        }
+
+        savedState.bows += 1;
+        sessionBows += 1;
+        persistState();
+        updateBowUI();
+
+        const isThirdBow = sessionBows % 3 === 0;
+
+        // Play resonant temple bronze chime (richer chord on the 3rd bow!)
+        playTempleChime(isThirdBow ? 432 : 396, isThirdBow ? 0.24 : 0.18);
+        if (isThirdBow) {
+          setTimeout(() => playTempleChime(528, 0.14), 210);
+          setTimeout(() => playTempleChime(648, 0.11), 430);
+        }
+
+        // Visual temple glow pulse
+        document.body.classList.add('blessing-pulse');
+        clearTimeout(performBowPrayer._pulseTimer);
+        performBowPrayer._pulseTimer = setTimeout(() => {
+          document.body.classList.remove('blessing-pulse');
+        }, isThirdBow ? 1400 : 850);
+
+        // Flare embers + release rising golden sparks & concentric ripples
+        sticks.forEach((st) => {
+          if (!st.lit) return;
+          st.emberFlare = isThirdBow ? 1.8 : 1.15;
+          const g = getStickGeometry(st);
+          spawnEmberSparks(g.tipX, g.tipY, isThirdBow ? 16 : 8, true);
+        });
+
+        ripples.push({
+          x: anchor.x,
+          y: anchor.y - 60 * anchor.scale,
+          life: 0,
+          maxLife: isThirdBow ? 1.55 : 1.15,
+          maxRadius: isThirdBow ? 230 : 165
+        });
+
+        if (isThirdBow) {
+          setTimeout(() => {
+            ripples.push({
+              x: anchor.x,
+              y: anchor.y - 60 * anchor.scale,
+              life: 0,
+              maxLife: 1.5,
+              maxRadius: 270
+            });
+          }, 220);
+        }
+
+        const msgIdx = sessionBows <= 3 ? sessionBows - 1 : 3 + ((sessionBows - 4) % (BOW_MESSAGES.length - 3));
+        showToast(BOW_MESSAGES[msgIdx], isThirdBow ? 3800 : 2800);
+
+        if (isThirdBow) {
+          launchWishRibbon('三拜礼成 · 恭祝罗亦四级高分必过！', true);
+        }
+      }
+
+      prayBtn.addEventListener('click', performBowPrayer);
+      incenseHitArea.addEventListener('click', performBowPrayer);
+
+      /* ==================== Relight Button (敬新香) ==================== */
+      document.getElementById('relightBtn').addEventListener('click', () => {
+        startRelightRitual();
+      });
+
+      /* ==================== Lucky Fortune Slip Modal (求四级上上签) ==================== */
+      const fortuneModal = document.getElementById('fortuneModal');
+      const fortuneBody = document.getElementById('fortuneBody');
+
+      const FORTUNE_SLIPS = [
+        {
+          rank: '上上签 · 大吉',
+          headline: '文昌点魁 · 高分稳过',
+          poem: '三炷清香达碧霄，\n耳清目明试题娇。\n从容落笔皆佳句，\n四级高分报喜早。',
+          detail: '【解签】听力如听乡音，阅读速锁答案，翻译与作文发挥惊艳。罗亦此次四级势如破竹，稳稳上岸！'
+        },
+        {
+          rank: '上上签 · 顺遂',
+          headline: '下笔有神 · 一战通关',
+          poem: '平日功夫暗里藏，\n今朝执笔吐芬芳。\n长篇阅读无滞碍，\n金榜题名姓氏扬。',
+          detail: '【解签】平时背过的词恰好考到，熟悉的句型派上大用场。保持节奏，425 轻松越过，直奔高分！'
+        },
+        {
+          rank: '上上签 · 锦鲤',
+          headline: '神机妙算 · 选啥对啥',
+          poem: '清风拂案墨生香，\n灵光一闪破迷障。\n会的稳拿满分值，\n犹疑落笔亦中奖。',
+          detail: '【解签】直觉精准度拉满，遇到二选一必选正解！考场心态沉稳，发挥更胜平日模考。'
+        },
+        {
+          rank: '上上签 · 鸿运',
+          headline: '译写生花 · 乘风上岸',
+          poem: '千言译就信达雅，\n妙笔生花满彩霞。\n待到放榜春风里，\n四级高分笑语哗。',
+          detail: '【解签】写作模板契合度极高，翻译词句自然地道，主观题成为强力拉分项，一次通关无悬念！'
+        },
+        {
+          rank: '上上签 · 圆满',
+          headline: '听辨澄明 · 势不可挡',
+          poem: '开篇听力似清泉，\n字字分明落耳边。\n一路顺风终卷早，\n捷报飞传喜气连。',
+          detail: '【解签】开局听力手感极佳，带动整场考试节奏行云流水，从容检查完试卷，高分收入囊中！'
+        }
+      ];
+
+      let lastFortuneIdx = -1;
+
+      function openFortuneModal() {
+        fortuneModal.classList.add('open');
+        drawFortuneSlip();
+      }
+
+      function drawFortuneSlip() {
+        playBambooRattle();
+        fortuneBody.innerHTML = `
+          <div class="fortune-shaking">
+            <div class="cylinder-icon">🎋</div>
+            <p style="margin-top:12px;color:#f3dcab;letter-spacing:0.16em;font-size:14px;">正在为罗亦诚心摇签…</p>
+          </div>
+        `;
+
+        setTimeout(() => {
+          let idx = Math.floor(Math.random() * FORTUNE_SLIPS.length);
+          if (idx === lastFortuneIdx) idx = (idx + 1) % FORTUNE_SLIPS.length;
+          lastFortuneIdx = idx;
+          const slip = FORTUNE_SLIPS[idx];
+
+          playTempleChime(528, 0.16);
+
+          fortuneBody.innerHTML = `
+            <div class="fortune-slip-paper">
+              <div class="fortune-rank">${slip.rank}</div>
+              <div class="fortune-headline">${slip.headline}</div>
+              <div class="fortune-poem">${slip.poem.replace(/\n/g, '<br/>')}</div>
+              <div class="fortune-detail">${slip.detail}</div>
+            </div>
+            <div class="modal-actions">
+              <button class="btn-secondary" id="redrawSlipBtn" type="button">再求一签</button>
+              <button class="btn-primary" id="acceptSlipBtn" type="button">接住这份好运</button>
+            </div>
+          `;
+
+          document.getElementById('redrawSlipBtn').addEventListener('click', drawFortuneSlip);
+          document.getElementById('acceptSlipBtn').addEventListener('click', () => {
+            fortuneModal.classList.remove('open');
+            launchWishRibbon(`罗亦抽中【${slip.headline}】${slip.rank}`, true);
+            showToast(`已为罗亦接住「${slip.headline}」好运！`, 2800);
+            sticks.forEach((st) => {
+              if (!st.lit) return;
+              st.emberFlare = 1.2;
+              const g = getStickGeometry(st);
+              spawnEmberSparks(g.tipX, g.tipY, 10, true);
+            });
+          });
+        }, 720);
+      }
+
+      document.getElementById('fortuneBtn').addEventListener('click', openFortuneModal);
+
+      /* ==================== Custom Blessing Modal (添一句祝福) ==================== */
+      const wishModal = document.getElementById('wishModal');
+      const wishInput = document.getElementById('wishInput');
+      const submitWishBtn = document.getElementById('submitWishBtn');
+
+      document.getElementById('wishBtn').addEventListener('click', () => {
+        wishModal.classList.add('open');
+        setTimeout(() => wishInput.focus(), 120);
+      });
+
+      document.getElementById('wishPresets').addEventListener('click', (e) => {
+        const chip = e.target.closest('.preset-chip');
+        if (!chip) return;
+        wishInput.value = chip.textContent;
+        wishInput.focus();
+      });
+
+      function submitCustomWish() {
+        const text = wishInput.value.trim();
+        if (!text) {
+          wishInput.focus();
+          return;
+        }
+        savedState.wishes.push(text);
+        if (savedState.wishes.length > 24) savedState.wishes.shift();
+        persistState();
+
+        wishModal.classList.remove('open');
+        wishInput.value = '';
+
+        if (!wishSkyEnabled) {
+          wishSkyEnabled = true;
+          wishSky.classList.remove('hidden');
+          document.getElementById('toggleWishBtn').classList.add('active');
+        }
+
+        playTempleChime(440, 0.15);
+        launchWishRibbon(text, true);
+        showToast('祈愿笺已升空，祝福送达罗亦！', 2600);
+      }
+
+      submitWishBtn.addEventListener('click', submitCustomWish);
+      wishInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') submitCustomWish();
+      });
+
+      /* ==================== Modal Close & Top Bar Toggles ==================== */
+      document.querySelectorAll('[data-close]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.getElementById(btn.dataset.close).classList.remove('open');
+        });
+      });
+
+      [fortuneModal, wishModal].forEach((overlay) => {
+        overlay.addEventListener('click', (e) => {
+          if (e.target === overlay) overlay.classList.remove('open');
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          fortuneModal.classList.remove('open');
+          wishModal.classList.remove('open');
+        }
+      });
+
+      const toggleWishBtn = document.getElementById('toggleWishBtn');
+      toggleWishBtn.addEventListener('click', () => {
+        wishSkyEnabled = !wishSkyEnabled;
+        wishSky.classList.toggle('hidden', !wishSkyEnabled);
+        toggleWishBtn.classList.toggle('active', wishSkyEnabled);
+      });
+
+      const toggleSoundBtn = document.getElementById('toggleSoundBtn');
+      const soundLabel = document.getElementById('soundLabel');
+      toggleSoundBtn.addEventListener('click', () => {
+        soundEnabled = !soundEnabled;
+        toggleSoundBtn.classList.toggle('active', soundEnabled);
+        soundLabel.textContent = soundEnabled ? '磬音 开' : '磬音 关';
+        if (soundEnabled) {
+          playTempleChime(528, 0.12);
+        }
+      });
+
+      /* ==================== Boot ==================== */
+      updateCanvasMetrics();
+      initDustMotes();
+      prewarmSmoke();
+      syncStickLegendUI();
+      updateBowUI();
+      scheduleAmbientWishes();
+      requestAnimationFrame(animate);
+
+      // Show a brief gentle greeting banner on first visit
+      setTimeout(() => {
+        showStatusBanner('三炷清香已敬上 · 祈愿罗亦英语四级顺利通过', 3800);
+      }, 650);
+
+      let resizeTimer = null;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+          updateCanvasMetrics();
+          initDustMotes();
+        }, 120);
+      });
+    })();
+  </script>
+</body>
+</html>
